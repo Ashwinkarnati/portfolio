@@ -119,7 +119,7 @@ export default function Hero() {
               {/* Profile image container */}
               <div className="relative w-full h-full bg-white dark:bg-slate-700 rounded-full overflow-hidden border-4 border-sky-100 dark:border-sky-900/50 shadow-2xl">
                 <img
-                  src="/profile.png" // Replace with your profile image
+                  src="/profile.jpg" // Replace with your profile image
                   alt="Karnati Ashwin"
                   className="w-full h-full object-cover"
                 />

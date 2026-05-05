@@ -72,7 +72,7 @@ export default function About() {
                   icon: "📚"
                 },
                 { 
-                  title: "GPA: 9.34", 
+                  title: "GPA: 9.30", 
                   desc: "B.Tech in Computer Science & Engineering at JNTUHUCESTH Hyderabad",
                   icon: "🎓"
                 },

@@ -9,7 +9,7 @@ const educationData = [
     degree: 'B.Tech in Computer Science & Engineering',
     institution: 'JNTUH University College of Engineering,Science and Technology Hyderabad',
     year: '2022 - 2026',
-    description: 'CGPA of 9.34 (as of now)',
+    description: 'CGPA of 9.30 (as of now)',
     icon: <FaGraduationCap className="w-5 h-5 text-sky-500" />,
     highlights: [
       'Recipient of Academic Excellence Scholarship',
